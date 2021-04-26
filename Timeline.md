@@ -18,4 +18,4 @@
 
 ## Sun. 
 
-* Complete Statewide Averages Frame and Readme
+* Complete Statewide Averages Frame and README
